@@ -1,0 +1,18 @@
+<!-- GENERATED — do not edit. Regenerate with `pnpm sync:impeccable` (impeccable@3.4.0). -->
+
+# Impeccable guidance — Typography
+
+Detector-enforced anti-patterns. Generated sites must avoid all of these; `impeccable detect` gates every variation before it is shown, deployed, or exported.
+
+- **All-caps body text** (`all-caps-body`, quality): Long passages in uppercase are hard to read. We recognize words by shape (ascenders and descenders), which all-caps removes. Reserve uppercase for short labels and headings.
+- **Font outside DESIGN.md** (`design-system-font`, quality): A font is used that is not declared in DESIGN.md typography. Use the documented type system or update DESIGN.md if this is an intentional brand addition.
+- **Font size outside DESIGN.md** (`design-system-font-size`, quality): A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.
+- **Crushed letter spacing** (`extreme-negative-tracking`, slop): Letter-spacing pulled tighter than the point where characters keep their own shapes costs legibility. Tighten display type optically, not destructively.
+- **Flat type hierarchy** (`flat-type-hierarchy`, slop): Font sizes are too close together — no clear visual hierarchy. Use fewer sizes with more contrast (aim for at least a 1.25 ratio between steps).
+- **Hero eyebrow / pill chip** (`hero-eyebrow-chip`, slop): A tiny uppercase letter-spaced label sitting immediately above an oversized hero headline — or the same shape rendered as a pill chip — is now the default AI SaaS hero. Drop the eyebrow, integrate the kicker into the headline, or run it as a navigation breadcrumb instead.
+- **Icon tile stacked above heading** (`icon-tile-stack`, slop): A small rounded-square icon container above a heading is the universal AI feature-card template — every generator outputs this exact shape. Try a side-by-side icon and heading, or let the icon sit in flow without its own container.
+- **Italic serif display headline** (`italic-serif-display`, slop): Oversized italic serif (Fraunces, Recoleta, Playfair, Newsreader-italic) as the primary hero headline reads as taste in isolation but has become the universal AI-startup landing page hero. Set roman, or move to a non-serif display face. Editorial / magazine register may legitimately want this — judge by context.
+- **Kicker / eyebrow label above heading** (`kicker-above-heading`, slop): A tiny tracked uppercase or small-caps label sitting as its own block directly above a heading is banned outright, repeated or not. Generated kickers never earn their place: the heading carries its own weight. Delete the label and let the heading speak; if the words matter, work them into the heading or the body.
+- **Oversized hero headline** (`oversized-h1`, slop): A full-sentence headline set at display size ends up dominating the viewport, leaving no room for anything else above the fold. A punchy one- or two-word headline at that size is fine — the problem is a long headline blown up too large. Set long headlines smaller, or tighten the copy.
+- **Overused font** (`overused-font`, slop): Inter, Roboto, Fraunces, Geist, Plus Jakarta Sans, and Space Grotesk are used on so many sites they no longer feel distinctive. Each new wave of AI-generated UIs converges on the same handful of faces. Choose a face that gives your interface personality.
+- **Single font without hierarchy** (`single-font`, slop): Only one font family is used for the entire page. A single family can work when weight and size contrast carry the hierarchy; otherwise pair a distinctive display font with a refined body font.

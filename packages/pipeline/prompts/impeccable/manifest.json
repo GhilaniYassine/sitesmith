@@ -1,0 +1,14 @@
+{
+  "impeccableVersion": "3.4.0",
+  "ruleCount": 60,
+  "files": [
+    "color-contrast.md",
+    "copy.md",
+    "general-quality.md",
+    "imagery.md",
+    "layout-space.md",
+    "motion.md",
+    "typography.md",
+    "visual-details.md"
+  ]
+}
