@@ -1,0 +1,31 @@
+{
+  "name": "@sitesmith/compiler",
+  "version": "0.0.0",
+  "private": true,
+  "description": "IR → standalone Next.js project emission, sourcemap sidecar, zip export",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "@sitesmith/elements": "workspace:*",
+    "@sitesmith/ir": "workspace:*",
+    "@sitesmith/render": "workspace:*"
+  },
+  "devDependencies": {
+    "@sitesmith/tooling": "workspace:*",
+    "@types/node": "catalog:",
+    "eslint": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  }
+}

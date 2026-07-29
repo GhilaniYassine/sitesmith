@@ -1,0 +1,6 @@
+{
+  "extends": "@sitesmith/tooling/tsconfig/library.json",
+  "compilerOptions": {
+    "types": ["node"]
+  }
+}
