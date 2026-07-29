@@ -1,0 +1,25 @@
+{
+  "name": "@sitesmith/worker",
+  "version": "0.0.0",
+  "private": true,
+  "description": "pg-boss job runner: generation runs, compile, critique, site builds, deploys",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "node --watch src/index.ts",
+    "start": "node dist/index.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "@sitesmith/db": "workspace:*"
+  },
+  "devDependencies": {
+    "@sitesmith/tooling": "workspace:*",
+    "@types/node": "catalog:",
+    "eslint": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  }
+}
