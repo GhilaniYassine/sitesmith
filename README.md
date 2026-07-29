@@ -18,19 +18,19 @@ A SaaS platform that turns a brand description into a genuinely unique, producti
 
 ## Monorepo layout
 
-| Path | Purpose |
-| --- | --- |
-| `apps/web` | Next.js platform app: dashboard, intake, editors, API routes |
-| `apps/worker` | pg-boss job runner: generation, compile, critique, build, deploy |
-| `packages/ir` | Site IR types, zod schemas, ChangeSet reducer, style compiler |
-| `packages/elements` | Headless element library: manifests + structural components |
-| `packages/render` | Shared IR → React interpreter (preview and compiled output) |
-| `packages/ai` | Provider abstraction + adapters |
-| `packages/pipeline` | Staged generation state machine + prompts |
-| `packages/critique` | Impeccable detect wrapper + LLM editorial critique |
-| `packages/compiler` | IR → standalone Next.js project emission; export |
-| `packages/db` | Drizzle schema, migrations, pg-boss setup |
-| `packages/tooling` | Shared tsconfig/eslint/prettier presets |
+| Path                | Purpose                                                          |
+| ------------------- | ---------------------------------------------------------------- |
+| `apps/web`          | Next.js platform app: dashboard, intake, editors, API routes     |
+| `apps/worker`       | pg-boss job runner: generation, compile, critique, build, deploy |
+| `packages/ir`       | Site IR types, zod schemas, ChangeSet reducer, style compiler    |
+| `packages/elements` | Headless element library: manifests + structural components      |
+| `packages/render`   | Shared IR → React interpreter (preview and compiled output)      |
+| `packages/ai`       | Provider abstraction + adapters                                  |
+| `packages/pipeline` | Staged generation state machine + prompts                        |
+| `packages/critique` | Impeccable detect wrapper + LLM editorial critique               |
+| `packages/compiler` | IR → standalone Next.js project emission; export                 |
+| `packages/db`       | Drizzle schema, migrations, pg-boss setup                        |
+| `packages/tooling`  | Shared tsconfig/eslint/prettier presets                          |
 
 ## Development
 
