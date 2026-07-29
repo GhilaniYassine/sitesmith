@@ -1,6 +1,17 @@
 packages:
   - "apps/*"
   - "packages/*"
+catalog:
+  typescript: ^7.0.2
+  eslint: ^10.8.0
+  vitest: ^4.1.10
+  zod: ^4.4.3
+  next: ^16.2.12
+  react: ^19.2.8
+  react-dom: ^19.2.8
+  "@types/node": ^22.18.0
+  "@types/react": ^19.2.0
+  "@types/react-dom": ^19.2.0
 allowBuilds:
   # puppeteer ships with impeccable but `impeccable detect` is static analysis;
   # skip the Chromium download unless a feature actually needs it
