@@ -1,0 +1,30 @@
+{
+  "name": "@sitesmith/pipeline",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Staged generation state machine (intake → divergence → realization → critique) + prompts",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "@sitesmith/ai": "workspace:*",
+    "@sitesmith/ir": "workspace:*",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@sitesmith/tooling": "workspace:*",
+    "eslint": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  }
+}
