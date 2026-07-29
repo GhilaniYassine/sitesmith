@@ -2,6 +2,7 @@
   "name": "sitesmith",
   "private": true,
   "version": "0.0.0",
+  "type": "module",
   "packageManager": "pnpm@11.17.0",
   "engines": {
     "node": ">=22"
@@ -12,7 +13,9 @@
     "test": "turbo run test",
     "typecheck": "turbo run typecheck",
     "dev": "turbo run dev",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "sync:impeccable": "node scripts/sync-impeccable.ts"
   },
   "devDependencies": {
     "impeccable": "3.4.0",
