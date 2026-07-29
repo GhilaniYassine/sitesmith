@@ -1,0 +1,7 @@
+{
+  "extends": "@sitesmith/tooling/tsconfig/library.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"]
+  }
+}
