@@ -34,9 +34,22 @@ A SaaS platform that turns a brand description into a genuinely unique, producti
 
 ## Development
 
+Requires Node 22 (`.nvmrc`) and pnpm 11 (`corepack enable`).
+
 ```sh
 pnpm install
-docker compose up -d   # local Postgres
-pnpm build
+docker compose up -d   # local Postgres (see .env.example for config)
+pnpm build             # turbo: all packages + apps
 pnpm test
+pnpm lint
+pnpm typecheck
 ```
+
+Notes:
+
+- Builds run on the native TypeScript 7 toolchain; linting resolves TS 6 internally
+  (typescript-eslint does not support TS 7 yet) — both are wired via `packages/tooling`.
+- Shared dependency versions live in the pnpm `catalog` (`pnpm-workspace.yaml`).
+- `pnpm sync:impeccable` regenerates the committed Impeccable prompt fragments in
+  `packages/pipeline/prompts/impeccable/` from the pinned `impeccable` release;
+  CI fails if they drift.
