@@ -16,5 +16,7 @@ allowBuilds:
   # puppeteer ships with impeccable but `impeccable detect` is static analysis;
   # skip the Chromium download unless a feature actually needs it
   puppeteer: false
+  # sharp downloads a prebuilt binary for next/image optimization
+  sharp: true
 minimumReleaseAgeExclude:
   - impeccable@3.4.0
