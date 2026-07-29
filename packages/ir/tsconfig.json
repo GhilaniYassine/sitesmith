@@ -1,0 +1,3 @@
+{
+  "extends": "@sitesmith/tooling/tsconfig/library.json"
+}
